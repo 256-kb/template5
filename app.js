@@ -73,7 +73,7 @@
     <figure class="gallery-card">
       <button type="button" class="gallery-btn" data-gallery-idx="${idx}" aria-label="Agrandir : ${esc(item.titre)}">
         <div class="gallery-img">
-          <img src="${esc(item.image)}" alt="${esc(item.titre)}" loading="lazy">
+          <img src="${esc(item.image)}" alt="${esc(item.alt || item.titre)}" loading="lazy">
         </div>
         <figcaption class="gallery-body">
           <span class="gallery-meta">${esc(item.categorie)} · ${esc(item.lieu)}</span>
@@ -88,7 +88,7 @@
       const item = cfg.realisations.items[Number(btn.dataset.galleryIdx)];
       if (!item || !lightbox) return;
       document.getElementById('lightbox-img').src = item.image;
-      document.getElementById('lightbox-img').alt = item.titre;
+      document.getElementById('lightbox-img').alt = item.alt || item.titre;
       document.getElementById('lightbox-meta').textContent = `${item.categorie} · ${item.lieu}`;
       document.getElementById('lightbox-title').textContent = item.titre;
       document.getElementById('lightbox-desc').textContent = item.description;
@@ -144,7 +144,8 @@
       SIREN : ${esc(cfg.identite.siren)}<br>
       Adresse : ${esc(cfg.contact.adresse)}, ${esc(cfg.contact.codePostal)} ${esc(cfg.contact.ville)}<br>
       Tél. : ${esc(cfg.contact.telephoneAffiche)} · E-mail : ${esc(cfg.contact.email)}</p>
-      <h3>Hébergement</h3>
+      ${cfg.creditsPhotos ? `<h3>Crédits photographiques</h3><p>${esc(cfg.creditsPhotos)}</p>` : ''}
+        <h3>Hébergement</h3>
       <p>Cloudflare Pages — Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis.</p>
       <h3>Confidentialité</h3>
       <p>Les coordonnées saisies servent uniquement à préparer votre devis ou rendez-vous atelier.</p>

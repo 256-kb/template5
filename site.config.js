@@ -51,7 +51,7 @@ window.SITE_CONFIG = {
     ctaPrincipal: "Prendre rendez-vous",
     ctaSecondaire: "Itinéraire vers l'atelier",
     image: "images/hero.jpg",
-    imageAlt: "Atelier de mécanique automobile moderne et propre avec véhicule sur pont élévateur deux colonnes",
+    imageAlt: "Intérieur d'atelier mécanique indépendant avec une berline surélevée sur un pont élévateur hydraulique",
     chiffresCles: [
       { valeur: "4,8 / 5", label: "sur 68 avis Google" },
       { valeur: "Toutes marques", label: "essence, diesel & hybride" },
@@ -120,20 +120,23 @@ window.SITE_CONFIG = {
     items: [
       {
         image: "images/real-1.jpg",
-        titre: "Diagnostic électronique & inspection moteur",
+        alt: "Compartiment moteur capot ouvert avec contrôle de la batterie et des niveaux par le mécanicien",
+        titre: "Révision moteur & contrôle batterie",
         lieu: "Atelier Basse-Goulaine",
-        categorie: "Diagnostic",
-        description: "Contrôle sous capot avec protection d'aile et valise de diagnostic multimarque pour identifier précisément l'origine d'un voyant."
+        categorie: "Entretien",
+        description: "Contrôle complet sous capot (niveaux, batterie, courroie d'accessoires, durites et filtration) avant chaque intervention."
       },
       {
         image: "images/real-2.jpg",
-        titre: "Remplacement disques ventilés & étrier",
+        alt: "Mécanicien contrôlant et réglant un étrier et un disque de frein automobile à la main",
+        titre: "Contrôle & remise en état du freinage",
         lieu: "Atelier Basse-Goulaine",
         categorie: "Freinage",
-        description: "Montage neuf de disques ventilés et contrôle complet des étriers, roulements et flexibles avant essai routier."
+        description: "Vérification de l'usure des disques et plaquettes, nettoyage des étriers et contrôle du liquide avant essai routier."
       }
     ]
   },
+  creditsPhotos: "Photographies de démonstration libres de droits via Pexels.",
   avisGoogle: {
     note: "4,8",
     nombre: 68,
